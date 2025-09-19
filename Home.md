@@ -1,6 +1,6 @@
 Initial date: yyyy/mm/dd
 
-Modified data: yyyy/mm/dd
+Modified date: yyyy/mm/dd
 
 # Project description
 
